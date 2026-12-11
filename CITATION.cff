@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Greenest Adequate Model: code and results"
+authors:
+  - family-names: Amarnath
+    given-names: K.N.
+    affiliation: "Dayananda Sagar University, Bengaluru, India"
+version: "1.0.0"
+date-released: 2026-12-10
+license: MIT

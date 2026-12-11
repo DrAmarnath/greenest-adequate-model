@@ -1,0 +1,44 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "cpu_model": "AMD EPYC 7B12",
+  "cpu_count": 2,
+  "codecarbon": "3.3.3",
+  "codecarbon_cpu_power_mode": "cpu_load",
+  "scikit-learn": "1.6.1",
+  "xgboost": "3.4.1",
+  "lightgbm": "4.6.0",
+  "models": [
+    "LR",
+    "DT",
+    "RF",
+    "XGB",
+    "LGBM",
+    "MLP"
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_trials": 20,
+  "cv_folds": 3,
+  "max_rows": 20000,
+  "n_jobs": 1,
+  "grid_factor": 0.727,
+  "alpha": 0.05,
+  "rel_margins": [
+    0.01,
+    0.02,
+    0.04
+  ],
+  "auc_margins": [
+    0.005,
+    0.01,
+    0.02
+  ],
+  "n_boot": 1000,
+  "out_dir": "gam_application"
+}
